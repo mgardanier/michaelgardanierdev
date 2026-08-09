@@ -4,7 +4,7 @@ author: "Ichiro Kishimi, Fumitake Koga"
 year: 2026
 dateRead: 2026-02-15
 amazonLink: "https://www.amazon.com/Courage-Be-Disliked-Phenomenon-Happiness/dp/1501197274"
-rating: 4.5
+rating: 4
 ---
 
 A dive into Adlerian psychology, structured as a conversation between a teacher and a student. The adversarial tone between the two helped drive the narrative, however sometimes it did feel a little contrived and unrealistic in terms of how the two interacted with each other.

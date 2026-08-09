@@ -4,7 +4,7 @@ author: "Simon Sinek"
 year: 2026
 dateRead: 2026-01-15
 amazonLink: "https://www.amazon.com/Start-Why-Leaders-Inspire-Everyone/dp/1591846447"
-rating: 5
+rating: 4
 ---
 
 I really enjoyed the ideas in this book more than I expected. It was pitched to me as a leadership book, but I found the concepts potentially more interesting even just applied to my every day life. Some of my logical, rationalization tendencies seemed to make more sense.

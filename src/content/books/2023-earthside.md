@@ -2,7 +2,7 @@
 title: "Earthside"
 author: "Dennis E. Taylor"
 year: 2023
-dateRead: 2026-12-24
+dateRead: 2026-07-15
 coverImage: "/assets/images/quantum-earth-earthside.jpg"
 amazonLink: "https://www.amazon.com/Earthside-Quantum-Earth-Dennis-Taylor/dp/1680683373"
 rating: 4

@@ -111,3 +111,5 @@ Deployment to AWS S3 is fully automated using GitHub Actions ([.github/workflows
    - `AWS_REGION`
    - `S3_BUCKET_NAME`
 4. **S3 Sync**: Syncs `dist/` directly to S3 with `--delete` (`aws s3 sync dist/ s3://${{ secrets.S3_BUCKET_NAME }}/ --delete`).
+
+<!-- hermes smoke test -->

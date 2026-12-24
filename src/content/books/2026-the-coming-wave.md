@@ -3,7 +3,7 @@ title: "The Coming Wave: AI, Power, and Our Future"
 author: " Mustafa Suleyman, Michael Bhaskar"
 year: 2026
 dateRead: 2026-08-3
-# coverImage: "/assets/images/your_cover_image.jpg"
+coverImage: "/assets/images/the-coming-wave.jpg"
 amazonLink: "https://www.amazon.com/Coming-Wave-Technology-Twenty-First-Centurys/dp/B0BVSW143K/ref=sr_1_1"
 rating: 3
 ---

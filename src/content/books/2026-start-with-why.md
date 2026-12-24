@@ -3,6 +3,7 @@ title: "Start with Why"
 author: "Simon Sinek"
 year: 2026
 dateRead: 2026-01-15
+coverImage: "/assets/images/start-with-why.jpg"
 amazonLink: "https://www.amazon.com/Start-Why-Leaders-Inspire-Everyone/dp/1591846447"
 rating: 4
 ---

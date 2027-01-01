@@ -40,6 +40,9 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
+  build: {
+    format: "file",
+  },
   markdown: {
     // Deprecated: the theme no longer uses remark-toc or remark-collapse. They
     // stay in package.json so a customised config importing them still builds,

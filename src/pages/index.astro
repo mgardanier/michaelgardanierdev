@@ -3,27 +3,29 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout title="Michael Gardanier" description="Personal website and portfolio of Michael Gardanier">
-  <section class="hero">
-    <h1>Hi, I'm Michael Gardanier</h1>
+  <section class="hero mb-12">
+    <h1 class="text-4xl font-bold text-primary mb-4">Hi, I'm Michael Gardanier</h1>
   </section>
 
   <section id="about" class="section">
-    <div class="profile-image">
-      <img src="/assets/images/profile_image.jpg" alt="Profile Picture of Michael Gardanier" />
+    <div class="flex flex-col md:flex-row items-center md:items-start gap-6 mb-8">
+      <div class="profile-image shrink-0">
+        <img src="/assets/images/profile_image.jpg" alt="Profile Picture of Michael Gardanier" class="profile-img" />
+      </div>
+      <div class="social-links-profile flex gap-4">
+        <a href="https://www.linkedin.com/in/michael-gardanier-056635b6/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="social-link text-3xl">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/mgardanier" target="_blank" rel="noopener noreferrer" title="GitHub" class="social-link text-3xl">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
     </div>
-    <div class="social-links-profile">
-      <a href="https://www.linkedin.com/in/michael-gardanier-056635b6/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-      </a>
-      <a href="https://github.com/mgardanier" target="_blank" rel="noopener noreferrer" title="GitHub">
-        <i class="fab fa-github"></i>
-      </a>
-    </div>
-    <h2>About Me</h2>
-    <p>
+    <h2 class="text-2xl font-semibold text-base-content mb-4">About Me</h2>
+    <p class="text-base-content/90 mb-4 leading-relaxed">
       I'm a software engineer with over 6 years of experience in full stack development. I love working on
       solving tough problems and learning new things.
     </p>
-    <p>When I'm not working, I love preteneding to be a woodworker and building FPV drones.</p>
+    <p class="text-base-content/70 leading-relaxed">When I'm not working, I love pretending to be a woodworker and building FPV drones.</p>
   </section>
 </BaseLayout>

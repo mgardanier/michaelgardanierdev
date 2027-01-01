@@ -23,7 +23,7 @@ const { title, author, coverImage, amazonLink, rating } = book.data;
       )
     )}
     <div class="book-info">
-      <h3>
+      <h3 class="book-title">
         {amazonLink ? (
           <a href={amazonLink} target="_blank" rel="noopener noreferrer">
             {title}

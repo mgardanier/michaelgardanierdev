@@ -11,20 +11,24 @@ const navItems = [
 ];
 ---
 
-<aside class="sidebar">
-  <h2>Navigation</h2>
-  <ul>
-    {
-      navItems.map((item) => (
-        <li>
-          <a
-            href={item.href}
-            class={currentPath === item.href || currentPath === item.href + '.html' || (item.href !== '/' && currentPath.startsWith(item.href)) ? 'active' : ''}
-          >
-            {item.label}
-          </a>
-        </li>
-      ))
-    }
-  </ul>
+<aside class="sidebar sidebar">
+  <div class="p-6 border-b border-base-300">
+    <h2 class="text-lg font-semibold text-primary">Navigation</h2>
+  </div>
+  <nav class="p-4">
+    <ul class="menu menu-compact gap-1">
+      {
+        navItems.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class={currentPath === item.href || currentPath === item.href + '.html' || (item.href !== '/' && currentPath.startsWith(item.href)) ? 'active' : ''}
+            >
+              {item.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
 </aside>

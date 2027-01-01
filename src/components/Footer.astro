@@ -1,17 +1,30 @@
 ---
+import type { HTMLAttributes } from "astro/types";
+import Socials from "./Socials.astro";
+import { useTranslations } from "@/i18n";
+
+type Props = {
+  noMarginTop?: boolean;
+} & HTMLAttributes<"footer">;
+
+const { noMarginTop = false, class: className, ...attrs } = Astro.props;
+
+const t = useTranslations(Astro.currentLocale);
 const currentYear = new Date().getFullYear();
 ---
 
-<footer class="footer p-6 bg-base-200 border-t border-base-300 w-full">
-  <div class="flex flex-col items-center gap-4">
-    <p class="text-base-content/70 text-sm">&copy; {currentYear} Michael Gardanier. All Rights Reserved.</p>
-    <div class="flex gap-4">
-      <a href="https://www.linkedin.com/in/michael-gardanier-056635b6/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="social-link text-2xl">
-        <i class="fab fa-linkedin"></i>
-      </a>
-      <a href="https://github.com/mgardanier" target="_blank" rel="noopener noreferrer" title="GitHub" class="social-link text-2xl">
-        <i class="fab fa-github"></i>
-      </a>
+<footer
+  class:list={["app-layout", { "mt-auto": !noMarginTop }, className]}
+  {...attrs}
+>
+  <div
+    class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"
+  >
+    <Socials />
+    <div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row">
+      <span>{t.footer.copyright} &#169; {currentYear}</span>
+      <span class="hidden sm:inline">&nbsp;|&nbsp;</span>
+      <span>{t.footer.allRightsReserved}</span>
     </div>
   </div>
 </footer>

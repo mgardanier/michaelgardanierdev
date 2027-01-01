@@ -21,12 +21,12 @@ const books = allBooks
   title={`Books Read | Michael Gardanier`}
   description={`Books read and key takeaways by Michael Gardanier`}
 >
-  <header>
-    <h1>Books I've Read</h1>
-    <p>Books read and key takeaways from {latestYear}.</p>
+  <header class="mb-8">
+    <h1 class="text-3xl font-bold text-primary mb-2">Books I've Read</h1>
+    <p class="text-base-content/70">Books read and key takeaways from {latestYear}.</p>
   </header>
 
-  <nav class="year-tabs" aria-label="Book years navigation">
+  <nav class="year-tabs flex flex-wrap gap-2 mb-8" aria-label="Book years navigation">
     {
       years.map((y) => (
         <a
@@ -42,9 +42,9 @@ const books = allBooks
   <section class="section">
     {
       books.length === 0 ? (
-        <p>No book reviews added yet.</p>
+        <p class="text-base-content/70">No book reviews added yet.</p>
       ) : (
-        <div class="books-grid">
+        <div class="books-grid grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {books.map((book) => (
             <BookCard book={book} />
           ))}

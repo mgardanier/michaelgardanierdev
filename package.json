@@ -1,7 +1,10 @@
 {
   "type": "module",
   "devDependencies": {
-    "husky": "^8.0.0"
+    "@astrojs/tailwind": "^5.1.5",
+    "daisyui": "^5.8.3",
+    "husky": "^8.0.0",
+    "tailwindcss": "^3.4.19"
   },
   "scripts": {
     "dev": "astro dev",

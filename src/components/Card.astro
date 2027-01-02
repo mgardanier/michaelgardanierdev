@@ -10,7 +10,7 @@ type Props = {
 
 const { variant: Heading = "h2", id, data, filePath } = Astro.props;
 
-const { title, description, ...props } = data;
+const { title, description, rating, ...props } = data;
 ---
 
 <li class="my-6">
@@ -24,6 +24,11 @@ const { title, description, ...props } = data;
   >
     <Heading transition:name={toTransitionName(id)}>
       {title}
+      {rating && (
+        <span class="ml-2 text-sm text-amber-500" aria-label={`Rating: ${rating}/5`}>
+          {Array.from({ length: rating }, (_, i) => i).map(() => "★").join("")}
+        </span>
+      )}
     </Heading>
   </a>
   <Datetime {...props} />

@@ -19,6 +19,7 @@ const posts = defineCollection({
       ogImage: image().or(z.string()).optional(),
       description: z.string(),
       canonicalURL: z.string().optional(),
+      rating: z.number().min(1).max(5).optional(),
       hideEditPost: z.boolean().optional(),
       hideToc: z.boolean().optional(),
       // An empty value means "not set", so the site timezone applies.

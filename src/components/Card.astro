@@ -10,27 +10,43 @@ type Props = {
 
 const { variant: Heading = "h2", id, data, filePath } = Astro.props;
 
-const { title, description, rating, ...props } = data;
+const { title, description, rating, coverImage, ...props } = data;
 ---
 
-<li class="my-6">
-  <a
-    href={getPostUrl(id, filePath, Astro.currentLocale)}
-    class:list={[
-      "text-accent inline-block text-lg font-medium",
-      "decoration-dashed underline-offset-4 hover:underline",
-      "focus-visible:no-underline focus-visible:underline-offset-0",
-    ]}
-  >
-    <Heading transition:name={toTransitionName(id)}>
-      {title}
-      {rating && (
-        <span class="ml-2 text-sm text-amber-500" aria-label={`Rating: ${rating}/5`}>
-          {Array.from({ length: rating }, (_, i) => i).map(() => "★").join("")}
-        </span>
-      )}
-    </Heading>
-  </a>
-  <Datetime {...props} />
-  <p>{description}</p>
+<li class="my-6 flex gap-4 items-start">
+  {coverImage && (
+    <a
+      href={getPostUrl(id, filePath, Astro.currentLocale)}
+      class="flex-shrink-0"
+      aria-hidden="true"
+    >
+      <img
+        src={coverImage}
+        alt=""
+        class="w-16 h-24 object-cover rounded shadow-sm"
+        loading="lazy"
+      />
+    </a>
+  )}
+  <div class="flex-1 min-w-0">
+    <a
+      href={getPostUrl(id, filePath, Astro.currentLocale)}
+      class:list={[
+        "text-accent inline-block text-lg font-medium",
+        "decoration-dashed underline-offset-4 hover:underline",
+        "focus-visible:no-underline focus-visible:underline-offset-0",
+      ]}
+    >
+      <Heading transition:name={toTransitionName(id)}>
+        {title}
+        {rating && (
+          <span class="ml-2 text-sm text-amber-500" aria-label={`Rating: ${rating}/5`}>
+            {Array.from({ length: rating }, (_, i) => i).map(() => "★").join("")}
+          </span>
+        )}
+      </Heading>
+    </a>
+    <Datetime {...props} />
+    <p>{description}</p>
+  </div>
 </li>

@@ -6,13 +6,12 @@ ogImage: "profile_image.jpg"
 
 I'm Michael Gardanier, a software engineer living in Utah, United States.
 
-This site is where I keep track of books I've read, with brief reviews and favorite thoughts from each one. Think of it as a reading log with opinions.
+This site is where I keep track of books I've read, with brief reviews and favorite thoughts from each one.
 
 ### What you'll find here
 
 - **Book reviews** — Mostly science fiction, non-fiction, and whatever catches my interest
-- **Yearly roundups** — Organized by year read
-- **No ads, no tracking** — Just static HTML hosted on S3
+- **Homelab notes** — Self-hosted services and infrastructure
 
 ### Elsewhere
 

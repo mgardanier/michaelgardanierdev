@@ -16,6 +16,7 @@ if (!about) {
 }
 
 const { Content } = await render(about);
+const profileImage = "/assets/images/profile_image.jpg";
 ---
 
 <Layout
@@ -29,7 +30,25 @@ const { Content } = await render(about);
   <Breadcrumb />
 
   <Main pageTitle={about.data.title} class="app-prose">
-    <Content />
+    <div class="mb-10 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
+      <div class="flex-shrink-0">
+        <img
+          src={profileImage}
+          alt="Michael Gardanier"
+          class="size-32 rounded-full border-4 border-border shadow-lg"
+        />
+      </div>
+      <div class="text-center sm:text-left">
+        <h1 class="text-3xl font-bold">{about.data.title}</h1>
+        <p class="mt-2 text-muted-foreground text-lg">
+          Software engineer based in Utah, United States
+        </p>
+      </div>
+    </div>
+
+    <hr class="border-border my-10" />
+
+    <Content class="animate-fade-in-up" />
   </Main>
 
   <Footer />

@@ -42,15 +42,15 @@ const sortedYears = Array.from(postsByYear.keys()).sort((a, b) => b - a);
     data-home-path={homePath}
     class="app-layout my-1"
   >
-    <section id="hero" class="border-border border-b pt-8 pb-6">
+    <section id="hero" class="border-border border-b pt-8 pb-6" data-animate="fade-in-up">
       <h1 class="my-4 inline-block text-4xl font-bold sm:my-8 sm:text-5xl">
         {config.site.title}
       </h1>
 
-      <p>
+      <p data-animate="fade-in-up">
         {config.site.description}
       </p>
-      <p class="mt-2">
+      <p class="mt-2" data-animate="fade-in-up">
         Browse {" "}
         <LinkButton
           class="hover:text-accent underline decoration-dashed underline-offset-4"
@@ -69,7 +69,7 @@ const sortedYears = Array.from(postsByYear.keys()).sort((a, b) => b - a);
       </p>
       {
         socials.length > 0 && (
-          <div class="mt-4 flex max-sm:flex-col sm:items-center">
+          <div class="mt-4 flex max-sm:flex-col sm:items-center" data-animate="fade-in-up">
             <div class="me-2 mb-1 whitespace-nowrap sm:mb-0">
               {t.home.socialLinks}:
             </div>
@@ -79,7 +79,7 @@ const sortedYears = Array.from(postsByYear.keys()).sort((a, b) => b - a);
       }
     </section>
 
-    <section id="highlights" class="pt-12 pb-6">
+    <section id="highlights" class="pt-12 pb-6" data-animate-stagger>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <a
           href={getRelativeLocaleUrl(locale, "posts")}
